@@ -1,0 +1,6 @@
+name: AttributeFix
+version: 1.0.0
+main: com.example.bookunpatch.BookUnpatchPlugin
+api-version: '1.21'
+description: Fixes Attribute Fix
+author: example
